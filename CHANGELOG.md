@@ -1,5 +1,7 @@
 ## 7 dicembre 2026 — Io, Tu… Volontari!
 
+Aggiunta in apertura la locandina della Piazza del Volontariato tratta dalle slide di CSV Abruzzo. La grafica Archimede apre il corpo della pagina.
+
 Aggiunta la pagina del progetto di volontariato, con il contributo di Archimede, l’incontro del 2 dicembre al Pala Becci e le fonti CSV Abruzzo. Integrata nell’archivio Eventi, nel carosello delle iniziative in home e nella sitemap.
 
 ## 5 novembre 2026 — Testimonianze Stefano e Davide

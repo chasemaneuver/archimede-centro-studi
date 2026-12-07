@@ -168,6 +168,16 @@ def prepare(root,config,common,render,articles=None,events=None):
         values['event.headingClass'] = ' event-heading--with-cover' if cover_in_heading else ''
         values['event.headingCover'] = cover if cover_in_heading else ''
         values['event.bodyCover'] = '' if cover_in_heading else cover
+        heading_image = event.get('headingImage')
+        if heading_image:
+            if asset_path(root,heading_image) is None:
+                raise ValueError('Immagine di apertura mancante: '+heading_image)
+            values['event.headingClass'] = ' event-heading--with-cover'
+            values['event.headingCover'] = (
+                '<figure class="article-image"><img src="./'+escape(heading_image,quote=True)+
+                '" width="'+str(event['headingImageWidth'])+'" height="'+str(event['headingImageHeight'])+
+                '" alt="'+escape(event['headingImageAlt'],quote=True)+'"></figure>'
+            )
         values['event.initiativeLinks'] = ''.join(
             '<a href="./'+escape(other['url'],quote=True)+'"'+
             (' aria-current="page"' if other['url']==event['url'] else '')+
