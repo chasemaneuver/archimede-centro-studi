@@ -98,9 +98,9 @@
     "titleFirst": "Io, Tu…",
     "titleEmphasis": "Volontari!",
     "eyebrow": "Scuola e cittadinanza attiva",
-    "intro": "Archimede Centro Studi APS ETS aderisce al percorso di CSV Abruzzo ETS che avvicina le scuole superiori alle associazioni del territorio. A Pescara, proponiamo un’esperienza di volontariato a sostegno dello studio.",
-    "description": "Il progetto Io, Tu… Volontari! di CSV Abruzzo ETS, la partecipazione di Archimede alla Piazza del Volontariato al Pala Becci e il percorso di sostegno allo studio a Pescara.",
-    "desc": "Scuole, associazioni e cittadinanza attiva. Dall’incontro al Pala Becci al percorso di volontariato a sostegno dello studio proposto da Archimede.",
+    "intro": "Archimede Centro Studi APS ETS aderisce al percorso di CSV Abruzzo ETS che avvicina le scuole superiori alle associazioni del territorio. A Pescara, proponiamo un’esperienza di volontariato tra studio, arte e lingue.",
+    "description": "Il progetto Io, Tu… Volontari! di CSV Abruzzo ETS, la partecipazione di Archimede alla Piazza del Volontariato al Pala Becci e il percorso tra supporto allo studio, laboratori artistici e corsi di lingua a Pescara.",
+    "desc": "Scuole, associazioni e cittadinanza attiva. Dall’incontro al Pala Becci al percorso di volontariato tra studio, arte e lingue proposto da Archimede.",
     "image": "io-tu-volontari.webp",
     "imageAlt": "Grafica Archimede per Io, Tu… Volontari!",
     "imageWidth": 1280,
@@ -121,7 +121,7 @@
     "featuredInHome": true,
     "homeEyebrow": "Scuola e volontariato",
     "homeTitle": "Io, Tu… Volontari!",
-    "homeSummary": "Un percorso di cittadinanza attiva a Pescara, con il volontariato a sostegno dello studio.",
+    "homeSummary": "Un percorso di cittadinanza attiva a Pescara, con il volontariato tra studio, arte e lingue.",
     "homeCta": "Scopri il progetto",
     "homeImage": "io-tu-volontari.webp"
   }

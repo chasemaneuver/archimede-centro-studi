@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Attività di volontariato
+
+La pagina esplicita laboratori artistici, corsi di lingua e destinatari dei diversi indirizzi del triennio.
+
 ## 8 dicembre 2026 — Calendario Io, Tu… Volontari!
 
 Confermati durata e calendario del percorso Archimede, 20 ore dal 15 gennaio al 30 aprile 2027.
