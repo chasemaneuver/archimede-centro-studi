@@ -83,6 +83,10 @@
           "label": "Pescara Solidale"
         },
         {
+          "url": "./io-tu-volontari.html",
+          "label": "Io, Tu… Volontari!"
+        },
+        {
           "url": "./lezioni-circolari.html",
           "label": "Lezioni Circolari"
         },
@@ -163,6 +167,11 @@
     {
       "url": "./pescara-solidale.html",
       "label": "Pescara Solidale",
+      "external": false
+    },
+    {
+      "url": "./io-tu-volontari.html",
+      "label": "Io, Tu… Volontari!",
       "external": false
     },
     {

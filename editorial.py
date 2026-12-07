@@ -162,9 +162,23 @@ def prepare(root,config,common,render,articles=None,events=None):
         values['event.period']='Conclusione: <time datetime="'+escape(event['end'],quote=True)+'">'+values['event.endLabel']+'</time>' if event.get('end') else values['event.endLabel']
         values['event.imageAttributes']=' width="'+str(event['imageWidth'])+'" height="'+str(event['imageHeight'])+'"' if event.get('imageWidth') and event.get('imageHeight') else ''
         values['event.imageAlt']=escape(event.get('imageAlt',event['title']),quote=True)
+        cover = ('<figure class="article-image"><a href="'+values['event.imageUrl']+'"><img src="'+
+                 values['event.imageUrl']+'" alt="'+values['event.imageAlt']+'"'+values['event.imageAttributes']+'></a></figure>')
+        cover_in_heading = event.get('coverInHeading', False)
+        values['event.headingClass'] = ' event-heading--with-cover' if cover_in_heading else ''
+        values['event.headingCover'] = cover if cover_in_heading else ''
+        values['event.bodyCover'] = '' if cover_in_heading else cover
+        values['event.initiativeLinks'] = ''.join(
+            '<a href="./'+escape(other['url'],quote=True)+'"'+
+            (' aria-current="page"' if other['url']==event['url'] else '')+
+            '>'+escape(other['title'])+' ↗</a>'
+            for other in events if other.get('status','current') not in ('past','cancelled')
+        )
         values['event.tagsData']=escape(json.dumps(tags,ensure_ascii=False),quote=True)
         values['event.tags']=''.join(f'<a href="./eventi.html?{escape(urlencode({"tag":tag}),quote=True)}">{escape(tag)}</a>' for tag in tags)
         values['event.body']=render(body_source(root,event),values)
+        closing_file=event.get('closingFile')
+        values['event.closing']=render(body_source(root,dict(event,contentFile=closing_file)),values) if closing_file else ''
         schema={'@context':'https://schema.org','@type':'WebPage','name':event.get('structuredName',event['title']),
                 'url':scalars['canonical'],'description':event.get('structuredDescription',scalars['description']),'inLanguage':'it-IT'}
         # An end date alone (e.g. a voucher programme) does not establish a dated Event.
@@ -180,6 +194,7 @@ def prepare(root,config,common,render,articles=None,events=None):
         registration=render(event.get('registrationUrl',''),common)
         if registration and not registration.startswith(('https://','mailto:')): raise ValueError('Link iscrizioni non ammesso.')
         values['event.registration']=f'<a class="button primary" href="{escape(registration,quote=True)}">'+escape(event.get('registrationLabel','Iscriviti o chiedi informazioni'))+' ↗</a>' if registration and status not in ('past','cancelled') else ''
+        values['event.bodyRegistration'] = '' if closing_file else values['event.registration']
         if event.get('layout','standard')=='existing': page_values[event['url']]=values
         else:
             if (root/'templates'/(event['url']+'.in')).exists(): raise ValueError('URL evento standard già occupato: '+event['url'])

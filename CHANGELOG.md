@@ -1,3 +1,7 @@
+## 7 dicembre 2026 — Io, Tu… Volontari!
+
+Aggiunta la pagina del progetto di volontariato, con il contributo di Archimede, l’incontro del 2 dicembre al Pala Becci e le fonti CSV Abruzzo. Integrata nell’archivio Eventi, nel carosello delle iniziative in home e nella sitemap.
+
 ## 5 novembre 2026 — Testimonianze Stefano e Davide
 
 Ripristinata Stefano Cicalini e mantenuta Davide Di iorio come recensioni senza attribuzione o link alla piattaforma, su richiesta del centro. Testi, tag Scuola e voti originali conservati. Testimonianze manuali escluse dai conteggi delle piattaforme e dalla media esterna complessiva; Trustpilot riallineato al valore osservato 4,3/9.
