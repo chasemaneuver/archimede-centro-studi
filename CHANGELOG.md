@@ -1,6 +1,6 @@
 ## 8 dicembre 2026 — Calendario Io, Tu… Volontari!
 
-Confermate le date del percorso Archimede, dal 15 gennaio al 30 aprile 2027.
+Confermati durata e calendario del percorso Archimede, 20 ore dal 15 gennaio al 30 aprile 2027.
 
 ## 7 dicembre 2026 — Io, Tu… Volontari!
 
