@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Calendario Io, Tu… Volontari!
+
+Confermate le date del percorso Archimede, dal 15 gennaio al 30 aprile 2027.
+
 ## 7 dicembre 2026 — Io, Tu… Volontari!
 
 Aggiunta in apertura la locandina della Piazza del Volontariato tratta dalle slide di CSV Abruzzo. La grafica Archimede apre il corpo della pagina.
