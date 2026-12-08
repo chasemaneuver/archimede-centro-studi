@@ -1044,4 +1044,6 @@ h1,h2,h3{color:var(--brand-blue)}
 .footer-explore-group .footer-links{gap:9px}
 .footer-explore-group .footer-links a{width:fit-content;max-width:100%}
 @media(max-width:480px){.footer-explore-groups{gap:20px}.footer-explore-group .footer-links{font-size:12px}}
-
+/* The upper edge meets the background of the preceding section. */
+.site-footer{position:relative}
+.footer-wave{position:absolute;bottom:calc(100% - 1px);left:0;display:block;width:100%;height:clamp(18px,2.7vw,38px);pointer-events:none}

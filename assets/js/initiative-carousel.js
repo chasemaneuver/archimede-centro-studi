@@ -12,11 +12,18 @@ document.querySelectorAll('.home-initiatives').forEach(carousel => {
   let current = 0, rendered = -1, scrollFrame = 0, timer, userPaused = false, hovered = false, inView = false, resumeWithFocus = false;
   controls.hidden = false;
   carousel.classList.add('is-enhanced');
-  function stop() { clearTimeout(timer); }
+  const interval = 2000;
+  const clock = carousel.querySelector('.slide-clock i');
+  let progress;
+  function stop() {
+    clearTimeout(timer);
+    progress?.cancel();
+  }
   function schedule() {
     stop();
     if (userPaused || reduced.matches || hovered || document.hidden || !inView || (carousel.contains(document.activeElement) && !resumeWithFocus)) return;
-    timer = setTimeout(() => go(current + 1, false), 2000);
+    progress = clock?.animate([{ transform:'scaleX(0)' }, { transform:'scaleX(1)' }], { duration:interval, fill:'forwards' });
+    timer = setTimeout(() => go(current + 1, false), interval);
   }
   function buttonState() {
     pause.hidden = reduced.matches;

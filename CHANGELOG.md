@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Onde nella home e nel footer
+
+Pubblicata la copertina con sfumatura localizzata, disegni animati della mission, indicatore del carosello e curva orbitale verso le storie. Bordo a onda nel footer di tutte le pagine.
+
 ## 8 dicembre 2026 — Attività di volontariato
 
 La pagina esplicita laboratori artistici, corsi di lingua e destinatari dei diversi indirizzi del triennio.

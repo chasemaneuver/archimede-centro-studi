@@ -518,3 +518,7 @@ Esplora Archimede è allineato a sinistra sopra due colonne di gruppi. Sottotito
 
 ## 21 ottobre 2026 — Griglia delle guide gratuite
 La sezione Studiare oltre la lezione ha intestazione a due colonne, poi griglia delle guide a due colonne su PC e una su telefono. I capitoli restano all’interno della galleria della propria guida. Le schede mantengono testi, copertine e collegamenti approvati; titolo e introduzione non occupano una colonna accanto alle guide.
+
+## Onde nella home e nel footer
+
+Il bordo superiore del footer condiviso riprende la variante Onde in blu zaffiro e blu notte. Nella home il tratto di gesso, i disegni della mission e il pianetino accompagnano la lettura. La barra del carosello segue il timer di due secondi e i comandi di pausa. I nuovi effetti rispettano la preferenza di movimento ridotto.

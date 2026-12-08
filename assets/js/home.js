@@ -40,6 +40,15 @@ window.addEventListener('hashchange',followMovedSection);
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   if (preference.matches || !('IntersectionObserver' in window)) return;
   document.body.classList.add('motion-enabled');
+  const drawObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('draw');
+      drawObserver.unobserve(entry.target);
+    }
+  }, {threshold: .6});
+  document.querySelectorAll('.mission-sketch, .stories-wave').forEach(element => drawObserver.observe(element));
+
   const reveals = [...document.querySelectorAll('.method-visual, .mission-contact, .path-row, .home-stories .review-hero-grid > div')];
   const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(({target, isIntersecting}) => {
