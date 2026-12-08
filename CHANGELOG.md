@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Materiale personalizzato nella scelta dei servizi
+
+Riservato spazio al richiamo sotto i quattro pulsanti e sopra l’onda.
+
 ## 8 dicembre 2026 — Schermata di scelta dei servizi
 
 Titolo e pulsanti centrati in apertura. Schede visibili alla scelta con ingresso sfalsato.

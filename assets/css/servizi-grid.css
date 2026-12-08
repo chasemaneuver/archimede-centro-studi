@@ -62,7 +62,10 @@
 .service-choice {text-align:center;padding:clamp(1rem,4vw,3rem) 0}
 .service-choice h1 {margin:0 auto;color:white;font-size:clamp(2.4rem,5vw,5rem);line-height:1.04;max-width:18ch;text-wrap:balance}
 .service-choice .service-filters {justify-content:center;gap:.65rem;margin:1.6rem auto 0}
-#servizi.awaiting-choice {padding-block:0}
-.awaiting-choice .service-choice {min-height:calc(100svh - 68px);box-sizing:border-box;display:grid;align-content:center;justify-items:center}
+#servizi.awaiting-choice {padding-block:0 clamp(56px,6vw,88px)}
+.awaiting-choice > .wrap {min-height:calc(100svh - 184px);display:flex;flex-direction:column}
+.awaiting-choice .services-foot {margin-top:0}
+@media(max-width:680px){.awaiting-choice .services-foot{flex-direction:column;align-items:flex-start;gap:12px}}
+.awaiting-choice .service-choice {flex:1;min-height:16rem;box-sizing:border-box;display:grid;align-content:center;justify-items:center}
 .awaiting-choice .flip-help,.awaiting-choice #service-grid {display:none}
 @media(max-width:550px){.service-choice .service-filters:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(7rem,1fr))}}
