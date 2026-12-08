@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Mani e tracciati della home
+
+Corretta la posa del ragazzo in copertina. Il tratteggio della mission termina al centro del quinto punto e l’orbita delle storie prosegue fino al bordo destro.
+
 ## 8 dicembre 2026 — Ritocchi alla home
 
 Corretti gli oggetti sui banchi nella foto di copertina, sfumati i bordi dietro al titolo e mantenuto il solo tratto di gesso. La foto delle storie segue la curva zaffiro con una fascia di 1,5 cm CSS.
