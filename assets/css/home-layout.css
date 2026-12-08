@@ -1,7 +1,7 @@
 /* Photographic opening; other photo sections retain their own opacity. */
 .home-page main{overflow-x:clip}
 .home-photo-hero{min-height:calc(100svh - 88px);display:flex;align-items:center;justify-content:center;background:var(--paper)}
-.home-photo-hero::before{opacity:.75;background-position:center 58%}
+.home-photo-hero::before{--section-photo:url("./sfondo-terracotta-studio.webp?v=20261208-foto");opacity:.75;background-position:center 58%}
 .home-photo-hero::after{display:none}
 .home-photo-hero .hero-grid{display:block;text-align:center;padding-block:70px 110px}
 .home-photo-hero .hero-copy{margin-inline:auto;width:100%}
@@ -33,20 +33,30 @@
 
 /* Copertina, mission e passaggio alle storie */
 .home-photo-hero .hero-copy{position:relative;isolation:isolate;width:fit-content;max-width:100%}
-.home-photo-hero .hero-copy::before{content:"";position:absolute;inset:-38% -15% -34% -29%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 42% 52%,rgba(11,21,30,.8) 0%,rgba(11,21,30,.57) 37%,transparent 73%)}
+.home-photo-hero .hero-copy::before{content:"";position:absolute;inset:-80% -38%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 50% 50% at center,rgba(11,21,30,.78) 0%,rgba(11,21,30,.62) 31%,rgba(11,21,30,.28) 60%,rgba(11,21,30,.07) 82%,rgba(11,21,30,0) 100%)}
 #hero-title em{position:relative;display:inline-block}
+#hero-title em::after{content:none}
 .chalk-stroke{position:absolute;left:2%;bottom:-.12em;width:98%;height:.18em;overflow:visible;pointer-events:none;color:#fff}
 .chalk-stroke path,.mission-sketch path{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
 .chalk-stroke path{stroke-width:2.1}
 .mission-sketch{width:42px;height:42px;flex:0 0 42px;margin:2px 0 0 auto;color:#103b66;transform:rotate(-5deg)}
 .mission-sketch path{stroke-width:1.55}
 .mission-sketch path:last-child{color:#c93b2b}
-.stories-wave{height:clamp(44px,6vw,88px);position:relative;overflow:hidden;background:#f4f6f9;pointer-events:none}
-.stories-wave .swell{width:100%;height:100%;display:block}
-.stories-wave .orbit{position:absolute;right:-24px;bottom:-17px;width:210px;height:88px}
+.home-page .home-stories-full{padding-top:0}
+.stories-wave{
+  --curve-height:clamp(44px,6vw,88px);
+  --band:1.5cm;
+  height:calc(var(--curve-height) + var(--band));
+  margin-bottom:clamp(20px,3vw,42px);
+  position:relative;overflow:hidden;pointer-events:none;
+  background:linear-gradient(to bottom,#103b66 0 var(--band),transparent var(--band));
+}
+.stories-wave .swell{position:absolute;left:0;top:0;width:100%;height:var(--curve-height);display:block}
+.stories-wave .swell-band{top:calc(var(--band) - .25px)}
+.stories-wave .orbit{position:absolute;right:-24px;top:calc(var(--curve-height) * .32);width:170px;height:56px}
 .initiative-shell .slide-clock{position:absolute;inset:auto 0 0;height:4px;background:#ffffff45;pointer-events:none}
 .slide-clock i{display:block;width:100%;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
-@media(max-width:700px){.hero-classroom.home-photo-hero::before{background-position:49% center}.home-photo-hero .hero-copy::before{inset:-32% -12% -25% -19%}.mission-sketch{width:30px;height:30px;flex-basis:30px}.stories-wave .orbit{right:-30px;width:145px;height:64px;bottom:-13px}}
+@media(max-width:700px){.hero-classroom.home-photo-hero::before{background-position:49% center}.mission-sketch{width:30px;height:30px;flex-basis:30px}.stories-wave .orbit{right:-30px;width:145px;height:54px}}
 @keyframes chalk-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:no-preference){
  .chalk-stroke path{stroke-dasharray:1;animation:chalk-draw .85s .25s cubic-bezier(.27,.58,.38,1) both}

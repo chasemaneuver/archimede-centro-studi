@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Ritocchi alla home
+
+Corretti gli oggetti sui banchi nella foto di copertina, sfumati i bordi dietro al titolo e mantenuto il solo tratto di gesso. La foto delle storie segue la curva zaffiro con una fascia di 1,5 cm CSS.
+
 ## 8 dicembre 2026 — Onde nella home e nel footer
 
 Pubblicata la copertina con sfumatura localizzata, disegni animati della mission, indicatore del carosello e curva orbitale verso le storie. Bordo a onda nel footer di tutte le pagine.
