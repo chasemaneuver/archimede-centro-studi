@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Recensioni
+
+Citazione di Veronica Ghinfanti in apertura e riepiloghi compatti con collegamenti per leggere e scrivere recensioni.
+
 ## 8 dicembre 2026 — Aggiornamento Album
 
 Aggiunte due foto del Pala Becci, la locandina del CSV, la grafica Archimede del progetto e la copertina di Studiare per ricordare.
