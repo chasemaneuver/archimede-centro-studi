@@ -1047,3 +1047,11 @@ h1,h2,h3{color:var(--brand-blue)}
 /* The upper edge meets the background of the preceding section. */
 .site-footer{position:relative}
 .footer-wave{position:absolute;bottom:calc(100% - 1px);left:0;display:block;width:100%;height:clamp(18px,2.7vw,38px);pointer-events:none}
+
+main .page-intro:has(>.section-wave),.reviews-hero:has(>.section-wave){position:relative}
+.section-wave{position:absolute;bottom:-1px;left:0;width:100%;height:clamp(14px,1.9vw,28px);pointer-events:none;background:url("./onda-sezione.svg") center bottom / 100% 100% no-repeat}
+.review-pager:not([hidden]){display:flex;justify-content:flex-end;gap:10px;margin:0 0 16px}
+.review-pager button{border:1px solid #fff9;border-radius:50%;width:44px;height:44px;background:white;color:#103b66;font-size:23px;cursor:pointer}
+.review-pager button:disabled{opacity:.42;cursor:default}
+.review-pager button:focus-visible{outline:3px solid white;outline-offset:3px}
+.review-grid.is-paged{touch-action:pan-y pinch-zoom}

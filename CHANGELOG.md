@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Onde interne e raccolta recensioni
+
+Onda interna in tutte le pagine. Il filtro Tutte mostra tre recensioni per volta con frecce e gesto laterale.
+
 ## 8 dicembre 2026 — Mani e tracciati della home
 
 Corretta la posa del ragazzo in copertina. Il tratteggio della mission termina al centro del quinto punto e l’orbita delle storie prosegue fino al bordo destro.
