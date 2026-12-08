@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Aggiornamento Album
+
+Aggiunte due foto del Pala Becci, la locandina del CSV, la grafica Archimede del progetto e la copertina di Studiare per ricordare.
+
 ## 8 dicembre 2026 — Onde interne e raccolta recensioni
 
 Onda interna in tutte le pagine. Il filtro Tutte mostra tre recensioni per volta con frecce e gesto laterale.
