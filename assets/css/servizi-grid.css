@@ -57,3 +57,12 @@
 .service-filters button {min-height:44px;padding:.45rem .85rem;border:1px solid white;border-radius:2rem;background:transparent;color:white;font:inherit;font-weight:650;cursor:pointer}
 .service-filters button[aria-pressed="true"] {background:white;color:#103b66}
 .service-filters button:focus-visible {outline:3px solid #fff;outline-offset:3px}
+
+#servizi {position:relative}
+.service-choice {text-align:center;padding:clamp(1rem,4vw,3rem) 0}
+.service-choice h1 {margin:0 auto;color:white;font-size:clamp(2.4rem,5vw,5rem);line-height:1.04;max-width:18ch;text-wrap:balance}
+.service-choice .service-filters {justify-content:center;gap:.65rem;margin:1.6rem auto 0}
+#servizi.awaiting-choice {padding-block:0}
+.awaiting-choice .service-choice {min-height:calc(100svh - 68px);box-sizing:border-box;display:grid;align-content:center;justify-items:center}
+.awaiting-choice .flip-help,.awaiting-choice #service-grid {display:none}
+@media(max-width:550px){.service-choice .service-filters:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(7rem,1fr))}}

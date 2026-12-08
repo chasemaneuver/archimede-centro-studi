@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Schermata di scelta dei servizi
+
+Titolo e pulsanti centrati in apertura. Schede visibili alla scelta con ingresso sfalsato.
+
 ## 8 dicembre 2026 — Filtri nella pagina Tutti i servizi
 
 Aggiunti i filtri Tutti, Scuola, Università e Concorsi per le nove schede.

@@ -36,14 +36,21 @@ if (filters) {
   const buttons = filters.querySelectorAll('button');
   const services = document.querySelectorAll('#service-grid [data-ambiti]');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const section = filters.closest('.services');
   function selectGroup(group) {
+    section.classList.remove('awaiting-choice');
+    let index = 0;
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.serviceFilter === group));
     }
     for (const service of services) {
       service.hidden = group !== 'tutti' && !service.dataset.ambiti.split(' ').includes(group);
       if (!service.hidden && !reducedMotion.matches) {
-        service.animate([{opacity: 0.4}, {opacity: 1}], {duration: 180});
+        const x = index % 2 ? 10 : -10;
+        service.animate([
+          {opacity: 0, transform: `translate(${x}px, 12px)`},
+          {opacity: 1, transform: 'none'}
+        ], {duration: 280, delay: (index++ % 3) * 55, fill: 'backwards'});
       }
     }
   }
@@ -57,5 +64,12 @@ if (filters) {
       target.scrollIntoView();
     }
   });
+  const linkedCard = document.getElementById(location.hash.slice(1))?.closest('.flip-card');
+  if (linkedCard) {
+    selectGroup('tutti');
+  } else {
+    section.classList.add('awaiting-choice');
+    for (const service of services) service.hidden = true;
+  }
   filters.hidden = false;
 }
