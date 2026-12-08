@@ -381,3 +381,5 @@ Le gallerie usano le anteprime -thumb.webp; i link di ingrandimento conservano g
 Stefano Cicalini e Davide Di iorio sono conservati come kind:manual, senza link o marchio Trustpilot, con testi e tag Scuola originali. Gli ID storici sono mantenuti per i collegamenti alle schede. Non rimuoverli automaticamente confrontando l’elenco Trustpilot. Non conteggiarli nel riepilogo Trustpilot o nella media complessiva delle piattaforme.
 
 La pagina Tutti i servizi si apre con quattro pulsanti centrati. La scelta mostra le schede in pagina. I collegamenti diretti alle schede restano disponibili e senza JavaScript il catalogo è visibile.
+
+Il banner Eventi usa le immagini della proprietà image in events-data.json. I filtri agiscono sulle iniziative attive; le esperienze concluse restano nella griglia. Il cambio avviene ogni sette secondi.

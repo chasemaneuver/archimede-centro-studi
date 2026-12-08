@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Banner Eventi
+
+Le iniziative in corso alternano le immagini originali ogni sette secondi, con filtri, frecce e pausa.
+
 ## 8 dicembre 2026 — Materiale personalizzato nella scelta dei servizi
 
 Riservato spazio al richiamo sotto i quattro pulsanti e sopra l’onda.
