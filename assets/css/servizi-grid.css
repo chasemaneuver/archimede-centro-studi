@@ -51,3 +51,9 @@
 @media(max-width:360px){.flip-card .service-photo-cover{padding:18px}.flip-card .service-cover-header h3{font-size:23px}.service-cover-tag{max-width:82px;padding:5px 6px}}
 
 .service-back-mode{color:#e2e8ef;font-size:9px;letter-spacing:.08em;line-height:1.5;margin-bottom:12px}
+
+.service-filters {display:flex;flex-wrap:wrap;gap:.45rem;margin:1.5rem 0 1rem}
+.service-filters[hidden], #service-grid .flip-card[hidden] {display:none}
+.service-filters button {min-height:44px;padding:.45rem .85rem;border:1px solid white;border-radius:2rem;background:transparent;color:white;font:inherit;font-weight:650;cursor:pointer}
+.service-filters button[aria-pressed="true"] {background:white;color:#103b66}
+.service-filters button:focus-visible {outline:3px solid #fff;outline-offset:3px}

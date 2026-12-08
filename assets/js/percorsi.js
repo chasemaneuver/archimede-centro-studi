@@ -30,3 +30,32 @@ document.querySelectorAll('.flip-card').forEach(card=>{
   card.addEventListener('keydown',event=>{if(event.key==='Escape'&&expanded){event.preventDefault();pinned=false;showDetails(false);button.focus();}});
 });
 
+
+const filters = document.querySelector('.service-filters');
+if (filters) {
+  const buttons = filters.querySelectorAll('button');
+  const services = document.querySelectorAll('#service-grid [data-ambiti]');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  function selectGroup(group) {
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.dataset.serviceFilter === group));
+    }
+    for (const service of services) {
+      service.hidden = group !== 'tutti' && !service.dataset.ambiti.split(' ').includes(group);
+      if (!service.hidden && !reducedMotion.matches) {
+        service.animate([{opacity: 0.4}, {opacity: 1}], {duration: 180});
+      }
+    }
+  }
+  for (const button of buttons) {
+    button.addEventListener('click', () => selectGroup(button.dataset.serviceFilter));
+  }
+  window.addEventListener('hashchange', () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.closest('.flip-card[hidden]')) {
+      selectGroup('tutti');
+      target.scrollIntoView();
+    }
+  });
+  filters.hidden = false;
+}

@@ -1,3 +1,7 @@
+## 8 dicembre 2026 — Filtri nella pagina Tutti i servizi
+
+Aggiunti i filtri Tutti, Scuola, Università e Concorsi per le nove schede.
+
 ## 8 dicembre 2026 — Recensioni
 
 Citazione di Veronica Ghinfanti in apertura e riepiloghi compatti con collegamenti per leggere e scrivere recensioni.
