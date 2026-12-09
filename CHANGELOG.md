@@ -1,3 +1,7 @@
+## 9 dicembre 2026 — Raccordi delle onde e banner Eventi
+
+Onde interne raccordate allo sfondo successivo, fascia contatti grigia in Percorsi e linea bianca sincronizzata con le slide degli eventi.
+
 ## 8 dicembre 2026 — Banner Eventi
 
 Le iniziative in corso alternano le immagini originali ogni sette secondi, con filtri, frecce e pausa.

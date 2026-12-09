@@ -2,10 +2,25 @@ const deck = document.getElementById('events-current');
 const panel = document.querySelector('.event-controls');
 const slides = [...deck.querySelectorAll('.event-card')];
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
-let paused = motion.matches, timer, active, visible = false;
+const clock = document.createElement('span');
+clock.className = 'event-clock';
+clock.setAttribute('aria-hidden', 'true');
+const fill = clock.appendChild(document.createElement('i'));
+deck.append(clock);
+let paused = motion.matches, animation, active, visible = false;
+
+function syncClock() {
+  if (!animation) return;
+  if (paused || !visible || document.hidden || deck.contains(document.activeElement)) {
+    animation.pause();
+  } else {
+    animation.play();
+  }
+}
 
 function render(index) {
-  clearTimeout(timer);
+  animation?.cancel();
+  animation = null;
   const items = slides.filter(card => !card.hidden);
   active = items.length ? items[(index + items.length) % items.length] : null;
   for (const card of slides) {
@@ -15,8 +30,12 @@ function render(index) {
   panel.hidden = items.length < 2;
   panel.querySelector('output').textContent = (items.indexOf(active)+1)+' / '+items.length;
   panel.querySelector('[data-pause]').textContent = paused ? 'Riprendi' : 'Pausa';
-  if (!paused && visible && !document.hidden && items.length > 1 && !deck.contains(document.activeElement)) {
-    timer = setTimeout(() => step(1), 7000);
+  clock.hidden = items.length < 2;
+  if (!clock.hidden) {
+    animation = fill.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],
+      {duration:7000, fill:'both'});
+    animation.onfinish = () => step(1);
+    syncClock();
   }
 }
 function step(n) {
@@ -26,11 +45,11 @@ deck.classList.add('event-slider');
 const featured = slides.find(card => card.querySelector('a').getAttribute('href') === './io-tu-volontari.html');
 panel.querySelector('[data-prev]').onclick = () => step(-1);
 panel.querySelector('[data-next]').onclick = () => step(1);
-panel.querySelector('[data-pause]').onclick = () => {paused = !paused; step(0);};
+panel.querySelector('[data-pause]').onclick = () => {paused = !paused; panel.querySelector('[data-pause]').textContent = paused ? 'Riprendi' : 'Pausa'; syncClock();};
 document.querySelector('.archive-filters').addEventListener('click',()=>render(0));
-document.addEventListener('visibilitychange',()=>step(0));
-deck.addEventListener('focusin',()=>clearTimeout(timer));
-deck.addEventListener('focusout',()=>setTimeout(()=>step(0),0));
-motion.addEventListener('change',()=>{paused = motion.matches;step(0);});
-new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;step(0);}).observe(deck);
+document.addEventListener('visibilitychange',syncClock);
+deck.addEventListener('focusin',syncClock);
+deck.addEventListener('focusout',()=>setTimeout(syncClock,0));
+motion.addEventListener('change',()=>{paused = motion.matches;panel.querySelector('[data-pause]').textContent = paused ? 'Riprendi' : 'Pausa';syncClock();});
+new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;syncClock();}).observe(deck);
 render(Math.max(0, slides.filter(card => !card.hidden).indexOf(featured)));

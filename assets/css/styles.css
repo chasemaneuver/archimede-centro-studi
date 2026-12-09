@@ -906,7 +906,7 @@ h1,h2,h3{color:var(--brand-blue)}
 
 .services-page .flip-toggle:hover{background:var(--surface-blue)}
 
-.services-page .page-next{background:var(--brand-white)}
+.services-page .page-next{background:transparent;border-top:0}
 
 @media(max-width:680px){.reviews-hero{padding:32px 0 38px}.reviews-platform-band{padding:12px 0}.reviews-page .review-collection{padding:22px 0 38px}}
 
@@ -1049,7 +1049,22 @@ h1,h2,h3{color:var(--brand-blue)}
 .footer-wave{position:absolute;bottom:calc(100% - 1px);left:0;display:block;width:100%;height:clamp(18px,2.7vw,38px);pointer-events:none}
 
 main .page-intro:has(>.section-wave),.reviews-hero:has(>.section-wave){position:relative}
-.section-wave{position:absolute;bottom:-1px;left:0;width:100%;height:clamp(14px,1.9vw,28px);pointer-events:none;background:url("./onda-sezione.svg") center bottom / 100% 100% no-repeat}
+.section-wave {
+  position:absolute;z-index:1;bottom:-1px;left:0;width:100%;
+  height:clamp(28px,3vw,46px);pointer-events:none;
+  background:url("./onda-sezione.svg?v=raccordo") center / 100% 100% no-repeat;
+}
+.section-wave::after {
+  content:"";position:absolute;inset:0;background:var(--wave-next,#f4f6f9);
+  mask:url("./onda-raccordo.svg") center / 100% 100% no-repeat;
+}
+section:has(>.section-wave){border-bottom:0}
+section:has(>.section-wave)+section{border-top:0}
+section:has(+.faq),section:has(+.program-tint){--wave-next:#f9e7e4}
+section:has(+.labs-making){--wave-next:#c93b2b}
+section:has(+.jobs-values),.resources-page .page-intro{--wave-next:#e2e8ef}
+section:has(+.reviews-platform-band){--wave-next:white}
+
 .review-pager:not([hidden]){display:flex;justify-content:flex-end;gap:10px;margin:0 0 16px}
 .review-pager button{border:1px solid #fff9;border-radius:50%;width:44px;height:44px;background:white;color:#103b66;font-size:23px;cursor:pointer}
 .review-pager button:disabled{opacity:.42;cursor:default}
