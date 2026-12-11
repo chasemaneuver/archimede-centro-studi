@@ -1,3 +1,7 @@
+## 11 dicembre 2026 — Anteprima del link alla home
+
+La home condivide il banner Archimede con i tre progetti solidali.
+
 ## 9 dicembre 2026 — Raccordi delle onde e banner Eventi
 
 Onde interne raccordate allo sfondo successivo, fascia contatti grigia in Percorsi e linea bianca sincronizzata con le slide degli eventi.
